@@ -1,5 +1,7 @@
 # E-commerce Purchase Intention MLOps
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/ecommerce-purchase-intention-mlops/images/guide.png" alt="A balance compares the cost of a missed purchase with unnecessary contact.">
+
 **Which model would you use if every unnecessary customer intervention cost money?**
 
 The [held-out comparison](https://github.com/NavidBroumandfar/ecommerce-purchase-intention-mlops/blob/main/reports/model_results.md) contains 382 sessions that ended in a purchase. Read the confusion matrices at the recorded thresholds before choosing a model.
