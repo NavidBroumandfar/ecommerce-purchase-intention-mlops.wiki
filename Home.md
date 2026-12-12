@@ -1,8 +1,11 @@
 # E-commerce Purchase Intention MLOps
 
-<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/ecommerce-purchase-intention-mlops/images/guide.png" alt="A balance compares the cost of a missed purchase with unnecessary contact.">
-
 **Which model would you use if every unnecessary customer intervention cost money?**
+
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/ecommerce-purchase-intention-mlops/05416cbe57a20df429e9d15310c44365278ce6ef/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/ecommerce-purchase-intention-mlops/05416cbe57a20df429e9d15310c44365278ce6ef/docs/visuals/workflow.svg" alt="Session features feed two candidate models. The selected pipeline supports local predictions and evaluation.">
+</picture>
 
 The [held-out comparison](https://github.com/NavidBroumandfar/ecommerce-purchase-intention-mlops/blob/main/reports/model_results.md) contains 382 sessions that ended in a purchase. Read the confusion matrices at the recorded thresholds before choosing a model.
 
